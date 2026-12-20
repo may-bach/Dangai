@@ -19,7 +19,9 @@ export const ARCS: Arc[] = [
                     { id: 3, slug: "part-3-the-explosion", title: "Part 3: Assisstant", locked: false },
                     { id: 4, slug: "part-4-trouble", title: "Part 4: Trouble", locked: false },
                     { id: 5, slug: "part-5-warning", title: "Part 5: Warning", locked: false },
-                    { id: 8, slug: "part-6-to-be-continued", title: "Part 6: To Be Continued", locked: true },
+                    { id: 6, slug: "part-6-shared-blame", title: "Part 6: Shared Blame", locked: false },
+                    { id: 7, slug: "part-7-first-night", title: "Part 7: First Night", locked: false },
+                    { id: 8, slug: "part-8-to-be-continued", title: "Part 8: To Be Continued", locked: true },
                 ]
             },
         ]
